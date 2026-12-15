@@ -20,8 +20,6 @@ c) Associação simples.
 d) Agregação.
 e) (x) Herança. 
 
-
-
 14) Em um sistema orientado a objetos, as classes Cachorro e Gato apresentam implementações diferentes do método emitirSom(). O conceito que permite que a mesma operação apresente comportamentos diferentes conforme o objeto é denominado:
 
 a) (x) Polimorfismo. 
@@ -29,8 +27,6 @@ b) Normalização.
 c) Decomposição funcional.
 d) Persistência de dados.
 e) Indexação.
-
-
 
 15) A Unified Modeling Language (UML) é amplamente utilizada na modelagem de sistemas orientados a objetos. Sobre a UML, assinale a alternativa correta.
 
@@ -60,7 +56,6 @@ b) O método estudar() retorna obrigatoriamente um texto.
 c) (x)Os atributos são privados e os métodos apresentados são públicos. 
 d) A classe não possui atributos.
 e) O método getNome() é privado e não retorna valores.
-
 
 18) Em um sistema de biblioteca, uma classe Usuário está relacionada à classe Empréstimo. Um usuário pode realizar vários empréstimos, enquanto cada empréstimo pertence a um único usuário. Em um diagrama de classes UML, a multiplicidade mais adequada para esse relacionamento, considerando que um usuário pode não ter realizado nenhum empréstimo, é:
 
